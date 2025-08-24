@@ -1,0 +1,162 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    font-size: 1.2rem;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #2a5298, #1e3c72);
+    padding: 15px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+    z-index: 1;
+}
+
+/* Glowing Logo */
+.logo {
+    position: relative;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.logo::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: conic-gradient(
+        #ff0057,
+        #fffd44,
+        #00ffea,
+        #ff0057
+    );
+    animation: rotate 5s linear infinite;
+}
+
+.logo::after {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    background: #1e3c72;
+    border-radius: 50%;
+}
+
+.logo img {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Menu */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: color 0.3s, transform 0.2s;
+    font-size: 1.1rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+nav ul a:hover {
+    color: #ffcc00;
+    transform: scale(1.1);
+}
+
+/* Main */
+main {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+main h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #1e3c72;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+main h2 {
+    font-size: 1.8rem;
+    margin: 30px 0 15px;
+    color: #2a5298;
+}
+
+ol {
+    text-align: left;
+    margin: 20px auto;
+    max-width: 600px;
+    padding-left: 20px;
+}
+
+ol a {
+    text-decoration: none;
+    color: #1e3c72;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+ol a:hover {
+    color: #ff6600;
+}
+
+/* Footer */
+footer {
+    background: #1e3c72;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+footer a {
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
